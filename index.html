@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover traditional handmade crafts, meet Nepalese artisans and find meaningful gifts at KALADHARA."
+    />
+    <title>KALADHARA | Handmade with Meaning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home">KALADHARA</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#categories">Explore Crafts</a>
+        <a href="#artisans">Artisans</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#giftFinder">Gift Finder</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="searchButton" aria-label="Search">
+          ⌕
+        </button>
+        <button class="icon-button" id="wishlistButton" aria-label="Wishlist">
+          ♡ <span id="wishCount">0</span>
+        </button>
+        <button class="bag-button" id="cartButton">
+          Bag <span id="cartCount">0</span>
+        </button>
+        <button class="login-button" id="accountButton">Login</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">OBJECTS WITH A STORY</p>
+          <h1>Made by hand.<br /><em>Made to mean</em><br />something.</h1>
+          <p class="hero-description">
+            Discover beautiful handmade creations, meet the artisans behind them
+            and bring a little piece of tradition into your everyday life.
+          </p>
+          <a class="button button-dark" href="#categories"
+            >Explore the collection <span>↗</span></a
+          >
+        </div>
+
+        <div class="hero-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=1400&q=85"
+            alt="Handmade ceramic vessels"
+          />
+        </div>
+      </section>
+
+      <!-- INTRO -->
+      <section class="intro-strip">
+        <p>Where hands create,<br /><em>and stories remain.</em></p>
+        <p class="intro-small">
+          Every handmade piece carries the time, skill and imagination of the
+          person who created it. Discover the beauty behind every creation.
+        </p>
+        <span class="intro-flower">✳</span>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="section" id="categories">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EXPLORE THE WORLD OF CRAFT</p>
+            <h2>Find your kind of <em>craft.</em></h2>
+          </div>
+          <a class="underlined-link" href="#shop">View all pieces ↗</a>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <!-- PRODUCTS -->
+      <section class="section shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE KALADHARA COLLECTION</p>
+            <h2>Made with care.<br /><em>Chosen by you.</em></h2>
+          </div>
+          <p class="heading-note">
+            Thoughtful objects, traditional techniques<br />and one-of-a-kind
+            creations.
+          </p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div class="filter-list" id="filters">
+            <button class="filter active" data-category="All">
+              All Pieces
+            </button>
+            <button class="filter" data-category="Mandala Art">
+              Mandala Art
+            </button>
+            <button class="filter" data-category="Newari Wood Carving">
+              Newari Wood Carving
+            </button>
+            <button class="filter" data-category="Traditional Pottery">
+              Traditional Pottery
+            </button>
+            <button class="filter" data-category="Dhaka Weaving">
+              Dhaka Weaving
+            </button>
+            <button class="filter" data-category="Lokta Paper Craft">
+              Lokta Paper Craft
+            </button>
+            <button class="filter" data-category="Metal Craft">
+              Metal Craft
+            </button>
+            <button class="filter" data-category="Felt Craft">
+              Felt Craft
+            </button>
+            <button
+              class="filter"
+              data-category="Himalayan Jewellery & Accessories"
+            >
+              Himalayan Jewellery & Accessories
+            </button>
+          </div>
+
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </div>
+
+        <div class="search-bar">
+          <input
+            type="search"
+            id="productSearch"
+            placeholder="Search handmade products..."
+          />
+          <span>⌕</span>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <!-- ARTISANS -->
+      <section class="section artisan-section" id="artisans">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE HANDS BEHIND THE WORK</p>
+            <h2>Meet the <em>artisans.</em></h2>
+          </div>
+          <p class="heading-note">
+            Every maker has a story.<br />Every craft carries a tradition.
+          </p>
+        </div>
+        <div class="artisan-grid" id="artisanGrid"></div>
+      </section>
+
+      <!-- WORKSHOPS -->
+      <section class="workshop-section" id="workshops">
+        <div class="workshop-photo">
+          <img
+            src="images/time-for-making.jpg"
+            alt="Traditional Nepali artisan creating handmade pottery"
+          />
+        </div>
+        <div class="workshop-copy">
+          <p class="eyebrow">LEARN. MAKE. CONNECT.</p>
+          <h2>Make time for<br /><em>making things.</em></h2>
+          <p>
+            Learn traditional and modern craft techniques through creative
+            workshops led by passionate makers.
+          </p>
+          <a href="#workshopList" class="button button-light"
+            >Explore workshops ↗</a
+          >
+        </div>
+      </section>
+
+      <section class="section" id="workshopList">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">LEARN FROM THE MAKERS</p>
+            <h2>Upcoming <em>workshops.</em></h2>
+          </div>
+        </div>
+        <div class="workshop-grid" id="workshopGrid"></div>
+      </section>
+
+      <!-- GIFT FINDER -->
+      <section class="gift-section" id="giftFinder">
+        <div class="gift-copy">
+          <p class="eyebrow">A GIFT WITH A STORY</p>
+          <h2>Find something<br /><em>meaningful.</em></h2>
+          <p>
+            Not sure what to choose? Tell us who you're shopping for, your
+            occasion and your budget. We'll find handmade gifts that match.
+          </p>
+          <button class="button button-dark" id="giftButton">
+            Start the gift finder ↗
+          </button>
+        </div>
+        <div class="gift-image">
+          <img
+            src="images/gift-finder-dhaka.jpg"
+            alt="Traditional Nepali Dhaka weaving and handmade textile gift"
+          />
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="story-section" id="about">
+        <div class="story-image">
+          <img
+            src="images/keep-the-craft.jpg"
+            alt="Nepali artisan creating traditional Newari wood carving"
+            loading="lazy"
+          />
+          <span class="round-stamp">MADE<br />WITH<br />CARE ✳</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>Keep the craft.<br /><em>Carry the story.</em></h2>
+          <p>
+            KALADHARA is a handmade marketplace connecting talented artisans
+            with people who appreciate creativity, culture and craftsmanship.
+          </p>
+          <p>
+            We aim to celebrate traditional skills, support local makers and
+            make handmade products easier to discover.
+          </p>
+          <div class="values">
+            <div><strong>01</strong><span>Celebrate heritage</span></div>
+            <div><strong>02</strong><span>Support artisans</span></div>
+            <div><strong>03</strong><span>Choose thoughtfully</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact-section" id="contact">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h2>Let's <em>connect.</em></h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <h3>Have a question?</h3>
+            <p>
+              Whether you're a customer, artisan or workshop enthusiast, we'd
+              love to hear from you.
+            </p>
+            <p><strong>Email</strong><br />hello@kaladhara.example</p>
+            <p><strong>Location</strong><br />Kathmandu, Nepal</p>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <label for="contactName">Your name</label>
+            <input id="contactName" required placeholder="Enter your name" />
+            <label for="contactEmail">Email address</label>
+            <input
+              id="contactEmail"
+              type="email"
+              required
+              placeholder="Enter your email"
+            />
+            <label for="contactMessage">Message</label>
+            <textarea
+              id="contactMessage"
+              rows="4"
+              required
+              placeholder="How can we help?"
+            ></textarea>
+            <button class="button button-dark" type="submit">
+              Send message ↗
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="#home">KALADHARA</a>
+        <p>
+          Made by hand, made to last.<br />Celebrating the people behind the
+          pieces.
+        </p>
+        <div class="footer-links">
+          <a href="#categories">Explore crafts</a>
+          <a href="#artisans">Artisans</a>
+          <a href="#workshops">Workshops</a>
+          <a href="#giftFinder">Gift finder</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 KALADHARA. All rights reserved.</span>
+        <span>MADE WITH INTENTION ✳</span>
+      </div>
+    </footer>
+
+    <!-- SHARED MODAL -->
+    <div class="overlay" id="overlay">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button class="modal-close" id="modalClose" aria-label="Close">
+          ×
+        </button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
